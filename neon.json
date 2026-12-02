@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "4.4.6",
+  "versionCode": 64,
+  "versionName": "4.4.7",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_IBO.apk",
-  "notas": "Ficha de partido, primero los partidos de los grandes, Ver en directo mejorado y nuevo reproductor de canales."
+  "notas": "Orden por competiciones (LaLiga primero) y Ver en directo prueba otras copias del canal si una falla."
 }
