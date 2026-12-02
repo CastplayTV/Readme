@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 63,
+  "versionName": "4.4.6",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_IBO.apk",
-  "notas": "Version inicial con actualizacion automatica."
+  "notas": "Ficha de partido, primero los partidos de los grandes, Ver en directo mejorado y nuevo reproductor de canales."
 }
