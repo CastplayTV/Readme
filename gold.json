@@ -1,6 +1,6 @@
 {
-  "versionCode": 414,
-  "versionName": "4.1.4",
+  "versionCode": 415,
+  "versionName": "4.1.5",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_Gold.apk",
-  "notas": "Nuevo nombre Castplay IPTV GOLD. Instala tambien el lanzador Castplay IPTV GOLD para tener el icono en el inicio."
+  "notas": "Una sola app Castplay IPTV GOLD con su icono en el inicio. Ya no hace falta el lanzador."
 }
