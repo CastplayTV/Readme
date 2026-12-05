@@ -1,6 +1,6 @@
 {
-  "versionCode": 419,
-  "versionName": "4.1.9",
+  "versionCode": 420,
+  "versionName": "4.2.0",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_Gold.apk",
-  "notas": "Orden por competiciones (LaLiga primero) y Ver en directo corregido."
+  "notas": "Inicio: todos los partidos de LaLiga de hoy y los proximos 3 dias, y el partido en directo destacado."
 }

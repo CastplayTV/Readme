@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "4.4.7",
+  "versionCode": 65,
+  "versionName": "4.4.8",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_IBO.apk",
-  "notas": "Orden por competiciones (LaLiga primero) y Ver en directo prueba otras copias del canal si una falla."
+  "notas": "Inicio: todos los partidos de LaLiga de hoy y los proximos 3 dias, y el partido en directo destacado."
 }
