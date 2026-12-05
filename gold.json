@@ -1,6 +1,6 @@
 {
-  "versionCode": 420,
-  "versionName": "4.2.0",
+  "versionCode": 422,
+  "versionName": "4.2.2",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_Gold.apk",
-  "notas": "Inicio: todos los partidos de LaLiga de hoy y los proximos 3 dias, y el partido en directo destacado."
+  "notas": "Movil: ya se puede deslizar con el dedo en las listas de canales, peliculas, series y partidos. Incluye el boton Ver estadisticas en inicio."
 }
