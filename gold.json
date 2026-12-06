@@ -2,5 +2,5 @@
   "versionCode": 423,
   "versionName": "4.2.3",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_Gold.apk",
-  "notas": "Si el servidor principal no responde en tu red, la app prueba sola un servidor de respaldo. Movil: ya se puede deslizar con el dedo en las listas de canales, peliculas, series y partidos. Incluye el boton Ver estadisticas en inicio."
+  "notas": "Movil: ya se puede deslizar con el dedo en las listas de canales, peliculas, series y partidos. Incluye el boton Ver estadisticas en inicio."
 }
