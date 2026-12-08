@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "4.4.13",
+  "versionCode": 71,
+  "versionName": "4.4.14",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_IBO.apk",
-  "notas": "Mejoras de estabilidad."
+  "notas": "Entra mas rapido y funciona mejor en mas dispositivos."
 }
