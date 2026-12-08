@@ -1,7 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "4.4.12",
+  "versionCode": 70,
+  "versionName": "4.4.13",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_IBO.apk",
-  "notas": "Movil: ya se puede deslizar con el dedo en las listas de canales, peliculas, series y partidos. Incluye el boton Ver estadisticas en inicio."
+  "notas": "Mejoras de estabilidad."
 }
-
