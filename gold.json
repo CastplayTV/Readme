@@ -1,6 +1,6 @@
 {
-  "versionCode": 424,
-  "versionName": "4.2.4",
+  "versionCode": 425,
+  "versionName": "4.2.5",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_Gold.apk",
-  "notas": "Mensajes mas claros cuando no se puede iniciar sesion. Movil: ya se puede deslizar con el dedo en las listas de canales, peliculas, series y partidos. Incluye el boton Ver estadisticas en inicio."
+  "notas": "Ahora funciona en mas televisores y dispositivos."
 }
