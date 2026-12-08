@@ -1,6 +1,6 @@
 {
-  "versionCode": 425,
-  "versionName": "4.2.5",
+  "versionCode": 426,
+  "versionName": "4.2.6",
   "apk": "https://github.com/CastplayTV/Readme/releases/latest/download/CastPlay_Gold.apk",
-  "notas": "Ahora funciona en mas televisores y dispositivos."
+  "notas": "Mejoras de estabilidad."
 }
